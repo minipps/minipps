@@ -33,11 +33,11 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ### anime
 
 <table><tr>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/745c6286dc2265f9b6f0d1b8784f937573f4eecb8761921b1ef7d9c50a08038f" alt="" title="Mahou Shoujo Madoka☆Magica · 2011 · Watch · 2026-12-01" width="120"><br><strong>Mahou Shoujo Madoka☆Magica</strong><br><small>2011 · Watch · 2026-12-01</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/f345378891e60c0b2918ee73b76d87869c15d98e20c12cf707025bd3ebbdc86a" alt="" title="FLCL · 2000 · Watch · 2026-08-08" width="120"><br><strong>FLCL</strong><br><small>2000 · Watch · 2026-08-08</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/1192d103aa0a672ae26fef35778676d1ab65601f9d76b6708469498a9831af08" alt="" title="Tokyo Godfathers · 2003 · Watch · 2025-12-24" width="120"><br><strong>Tokyo Godfathers</strong><br><small>2003 · Watch · 2025-12-24</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/3c6bfd19fe1df1ea436f2db636c1d4f59307256a833ac866561bf6c59c3f7d93" alt="" title="Chainsaw Man: Reze-hen · 2025 · Watch · 2025-12-24" width="120"><br><strong>Chainsaw Man: Reze-hen</strong><br><small>2025 · Watch · 2025-12-24</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/2e8d4bb7c0aa17ccf6e7cfdcd9ce6a1eb424f16dd4d070ff1baa7a89f612281a" alt="" title="CITY THE ANIMATION · 2025 · Watch · 2025-12-11" width="120"><br><strong>CITY THE ANIMATION</strong><br><small>2025 · Watch · 2025-12-11</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/116cd8130aa05f92aeccd8f6756a5ae5c3ce47f0004b38d3caa499a7182ce276" alt="" title="Odd Taxi: In the Woods · 2022 · Watch · 2025-08-31" width="120"><br><strong>Odd Taxi: In the Woods</strong><br><small>2022 · Watch · 2025-08-31</small></td>
 </tr></table>
 
 ### manga
@@ -53,11 +53,11 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ### films
 
 <table><tr>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/0646b84e8dc588eef54f9df021730b47436fbcba37f45eef615ffbc551a70945" alt="" title="Puella Magi Madoka Magica the Movie Part III: Rebellion · 2013 · Watch · 2026-12-01" width="120"><br><strong>Puella Magi Madoka Magica the Movie Part III: Rebellion</strong><br><small>2013 · Watch · 2026-12-01</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/8e3e19c178f03c0a038e473bc023ef30f9c2365dbb55a48639858e8dc4090e30" alt="" title="You Can See Everything · 2026 · Watch · 2026-11-26" width="120"><br><strong>You Can See Everything</strong><br><small>2026 · Watch · 2026-11-26</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/e2a6b8395925ac94ef57849ae62f36d8933535a38ac9c3a0c76828c748b8c26e" alt="" title="Other Mommy · 2026 · Watch · 2026-11-24" width="120"><br><strong>Other Mommy</strong><br><small>2026 · Watch · 2026-11-24</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6ec7907de8b5f093add70755b5f1072fcff876d69062f5cc9587b196bb1950c3" alt="" title="The Rocky Horror Picture Show · 1975 · Watch · 2026-11-13" width="120"><br><strong>The Rocky Horror Picture Show</strong><br><small>1975 · Watch · 2026-11-13</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/949c6c94c44cf6a2055d265ff45db666248dc5154f357ea7575360dfd9c6f934" alt="" title="Beauty and the Beast · 1978 · Watch · 2026-11-11" width="120"><br><strong>Beauty and the Beast</strong><br><small>1978 · Watch · 2026-11-11</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/61cc123fe829a4023e43715add1ec5d6ebb0f076a8c6d21a67b7b32922f03666" alt="" title="They Live · 1988 · Watch · 2026-10-29" width="120"><br><strong>They Live</strong><br><small>1988 · Watch · 2026-10-29</small></td>
 </tr></table>
 
 ### books
