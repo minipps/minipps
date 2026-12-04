@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/7c9cdcf4e3353d7a89550c1e453c036d089e690ed760abea7f0e10c807adde09" alt="" title="Cariño - soy una perra" width="120"><br><strong>Cariño - soy una perra</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/404d3552f07cfe958e0b6be0c00c2bf4975026c1099dddec7ba43546f0725f26" alt="" title="Aiko el grupo - Oda a la muerte de nuestro amor" width="120"><br><strong>Aiko el grupo - Oda a la muerte de nuestro amor</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
@@ -33,11 +33,11 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ### anime
 
 <table><tr>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/759ca0cfe2fb8db69275df26b9e2240adb7e3c0d21db8fc6cf788ec7c4b1a0f4" alt="" title="Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten · 2026 · Watch · 2026-12-04" width="120"><br><strong>Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten</strong><br><small>2026 · Watch · 2026-12-04</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/745c6286dc2265f9b6f0d1b8784f937573f4eecb8761921b1ef7d9c50a08038f" alt="" title="Mahou Shoujo Madoka☆Magica · 2011 · Watch · 2026-12-01" width="120"><br><strong>Mahou Shoujo Madoka☆Magica</strong><br><small>2011 · Watch · 2026-12-01</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/f345378891e60c0b2918ee73b76d87869c15d98e20c12cf707025bd3ebbdc86a" alt="" title="FLCL · 2000 · Watch · 2026-08-08" width="120"><br><strong>FLCL</strong><br><small>2000 · Watch · 2026-08-08</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/1192d103aa0a672ae26fef35778676d1ab65601f9d76b6708469498a9831af08" alt="" title="Tokyo Godfathers · 2003 · Watch · 2025-12-24" width="120"><br><strong>Tokyo Godfathers</strong><br><small>2003 · Watch · 2025-12-24</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/3c6bfd19fe1df1ea436f2db636c1d4f59307256a833ac866561bf6c59c3f7d93" alt="" title="Chainsaw Man: Reze-hen · 2025 · Watch · 2025-12-24" width="120"><br><strong>Chainsaw Man: Reze-hen</strong><br><small>2025 · Watch · 2025-12-24</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/2e8d4bb7c0aa17ccf6e7cfdcd9ce6a1eb424f16dd4d070ff1baa7a89f612281a" alt="" title="CITY THE ANIMATION · 2025 · Watch · 2025-12-11" width="120"><br><strong>CITY THE ANIMATION</strong><br><small>2025 · Watch · 2025-12-11</small></td>
 </tr></table>
 
 ### manga
