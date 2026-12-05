@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/404d3552f07cfe958e0b6be0c00c2bf4975026c1099dddec7ba43546f0725f26" alt="" title="Aiko el grupo - Oda a la muerte de nuestro amor" width="120"><br><strong>Aiko el grupo - Oda a la muerte de nuestro amor</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6fd407c950e651ebffb49961697cea25d100e85ce42af05872727d4413c18219" alt="" title="Rocketship - I&#x27;m Lost Without You Here" width="120"><br><strong>Rocketship - I&#x27;m Lost Without You Here</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
