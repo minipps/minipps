@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/f55a12267870a142244e7e35a98506222186fe72c605016da9e05cf3fb50e6e2" alt="" title="beabadoobee - Write Me A Letter" width="120"><br><strong>beabadoobee - Write Me A Letter</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6dfcd1935c2ccff476ec4374e0f85d6c59dec3a901f3daaa4e6a8e2675c1853a" alt="" title="Aiko el grupo - Introducción" width="120"><br><strong>Aiko el grupo - Introducción</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
@@ -53,11 +53,11 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ### films
 
 <table><tr>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/b772403b7a9898dd7f2f29eb572afbc8d72718b77197f9ac2d5ce19a42cac36f" alt="" title="Liz and the Blue Bird · 2018 · Rewatch · 2026-12-07" width="120"><br><strong>Liz and the Blue Bird</strong><br><small>2018 · Rewatch · 2026-12-07</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/52d04c0c7acb5006a11340cb129169cda419a1a17281580336196b24a06c7805" alt="" title="Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising- · 2026 · Watch · 2026-12-02" width="120"><br><strong>Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-</strong><br><small>2026 · Watch · 2026-12-02</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/0646b84e8dc588eef54f9df021730b47436fbcba37f45eef615ffbc551a70945" alt="" title="Puella Magi Madoka Magica the Movie Part III: Rebellion · 2013 · Watch · 2026-12-01" width="120"><br><strong>Puella Magi Madoka Magica the Movie Part III: Rebellion</strong><br><small>2013 · Watch · 2026-12-01</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/8e3e19c178f03c0a038e473bc023ef30f9c2365dbb55a48639858e8dc4090e30" alt="" title="You Can See Everything · 2026 · Watch · 2026-11-26" width="120"><br><strong>You Can See Everything</strong><br><small>2026 · Watch · 2026-11-26</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/e2a6b8395925ac94ef57849ae62f36d8933535a38ac9c3a0c76828c748b8c26e" alt="" title="Other Mommy · 2026 · Watch · 2026-11-24" width="120"><br><strong>Other Mommy</strong><br><small>2026 · Watch · 2026-11-24</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6ec7907de8b5f093add70755b5f1072fcff876d69062f5cc9587b196bb1950c3" alt="" title="The Rocky Horror Picture Show · 1975 · Watch · 2026-11-13" width="120"><br><strong>The Rocky Horror Picture Show</strong><br><small>1975 · Watch · 2026-11-13</small></td>
 </tr></table>
 
 ### books
