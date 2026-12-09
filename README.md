@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6dfcd1935c2ccff476ec4374e0f85d6c59dec3a901f3daaa4e6a8e2675c1853a" alt="" title="Aiko el grupo - Introducción" width="120"><br><strong>Aiko el grupo - Introducción</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/8d80d0550b62e0abf528db6da7d55d1da6602b5ef36b6b15aefa413bf1a5d6f7" alt="" title="Nino Bravo - Un Beso Y Una Flor (2025 Mix)" width="120"><br><strong>Nino Bravo - Un Beso Y Una Flor (2025 Mix)</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
