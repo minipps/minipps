@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/8d80d0550b62e0abf528db6da7d55d1da6602b5ef36b6b15aefa413bf1a5d6f7" alt="" title="Nino Bravo - Un Beso Y Una Flor (2025 Mix)" width="120"><br><strong>Nino Bravo - Un Beso Y Una Flor (2025 Mix)</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6fc7cb19e4f0626e77a024f4c1646e9129e5a1b604050fe8c07039cb40461113" alt="" title="Las Petunias - OBAMA HOPE" width="120"><br><strong>Las Petunias - OBAMA HOPE</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
