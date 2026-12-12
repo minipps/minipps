@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/6fc7cb19e4f0626e77a024f4c1646e9129e5a1b604050fe8c07039cb40461113" alt="" title="Las Petunias - OBAMA HOPE" width="120"><br><strong>Las Petunias - OBAMA HOPE</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/e419b6373fa052f1fba1647d6549fc364f626cb1917dbef77e24b3492c8e6c17" alt="" title="Basura Auditiva - DEJAD DE ENGAÑAR A LOS NIÑOS (ALBUM COMPLETO)" width="120"><br><strong>Basura Auditiva - DEJAD DE ENGAÑAR A LOS NIÑOS (ALBUM COMPLETO)</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
