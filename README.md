@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/e419b6373fa052f1fba1647d6549fc364f626cb1917dbef77e24b3492c8e6c17" alt="" title="Basura Auditiva - DEJAD DE ENGAÑAR A LOS NIÑOS (ALBUM COMPLETO)" width="120"><br><strong>Basura Auditiva - DEJAD DE ENGAÑAR A LOS NIÑOS (ALBUM COMPLETO)</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/54b43c72cb703bdcee4835b3b44ffe21a80810c53e38ae23d46c0325cae3703d" alt="" title="Trooper Salute - 成れの果て" width="120"><br><strong>Trooper Salute - 成れの果て</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
@@ -54,19 +54,19 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 
 <table><tr>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/b772403b7a9898dd7f2f29eb572afbc8d72718b77197f9ac2d5ce19a42cac36f" alt="" title="Liz and the Blue Bird · 2018 · Rewatch · 2026-12-07" width="120"><br><strong>Liz and the Blue Bird</strong><br><small>2018 · Rewatch · 2026-12-07</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/9981fd9bf4e393d003c68c06d65bc23f614b4d39c28c9b902528c23511204f6a" alt="" title="Out of Time · 2003 · Watch · 2026-12-06" width="120"><br><strong>Out of Time</strong><br><small>2003 · Watch · 2026-12-06</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/52d04c0c7acb5006a11340cb129169cda419a1a17281580336196b24a06c7805" alt="" title="Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising- · 2026 · Watch · 2026-12-02" width="120"><br><strong>Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-</strong><br><small>2026 · Watch · 2026-12-02</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/0646b84e8dc588eef54f9df021730b47436fbcba37f45eef615ffbc551a70945" alt="" title="Puella Magi Madoka Magica the Movie Part III: Rebellion · 2013 · Watch · 2026-12-01" width="120"><br><strong>Puella Magi Madoka Magica the Movie Part III: Rebellion</strong><br><small>2013 · Watch · 2026-12-01</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/8e3e19c178f03c0a038e473bc023ef30f9c2365dbb55a48639858e8dc4090e30" alt="" title="You Can See Everything · 2026 · Watch · 2026-11-26" width="120"><br><strong>You Can See Everything</strong><br><small>2026 · Watch · 2026-11-26</small></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/e2a6b8395925ac94ef57849ae62f36d8933535a38ac9c3a0c76828c748b8c26e" alt="" title="Other Mommy · 2026 · Watch · 2026-11-24" width="120"><br><strong>Other Mommy</strong><br><small>2026 · Watch · 2026-11-24</small></td>
 </tr></table>
 
 ### books
 
 <table><tr>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/fa15adc760cecb78cf652f3936ed0b8dcc22a2c088d1d56c0fd24791d0ea9c12" alt="" title="Slow Down: The Degrowth Manifesto · 2020 · Read · 2026-09-29" width="120"><br><strong>Slow Down: The Degrowth Manifesto</strong><br><small>2020 · Read · 2026-09-29</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/afc5601ec84f70565df9559bbebb2401d0fe168cdd7992ab9cfde30b20d27c0a" alt="" title="Slow Down: The Degrowth Manifesto · 2020 · Read · 2026-09-29" width="120"><br><strong>Slow Down: The Degrowth Manifesto</strong><br><small>2020 · Read · 2026-09-29</small></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/b0b699f9db3f34d839c949b4bd45e75ed00f52a87e8756a6bb1e7a0d11717b2f" alt="" title="The Stranger · 1942 · Read · 2026-08-04" width="120"><br><strong>The Stranger</strong><br><small>1942 · Read · 2026-08-04</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/9b6579e8d051d7da40c7a521f69d3100410b9192bc5555c07b8d7fcbf7e3e504" alt="" title="El extranjero · 1942 · Read · 2026-08-04" width="120"><br><strong>El extranjero</strong><br><small>1942 · Read · 2026-08-04</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/b6c09440f1bfbc591cfd43651f6b606076005dda044c206eb600dc7f72e682f8" alt="" title="Siddhartha · 1922 · Read · 2026-07-09" width="120"><br><strong>Siddhartha</strong><br><small>1922 · Read · 2026-07-09</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/b21d3c810a0d3d99880dbb3740b46a4df721facc9644ac77a556804973d78a00" alt="" title="Cat’s Cradle · 1963 · Read · 2026-06-17" width="120"><br><strong>Cat’s Cradle</strong><br><small>1963 · Read · 2026-06-17</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/7b5da1cab36a49c64831effe9059fa71afb26a029c761ec6cf7d7daa4d876da2" alt="" title="The Bell Jar · 1963 · Read · 2026-06-16" width="120"><br><strong>The Bell Jar</strong><br><small>1963 · Read · 2026-06-16</small></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/042698d0b5e94d7de68c490a636145797cf9fc4f36ba5c78b601fadfe6f464fa" alt="" title="Siddhartha · 1922 · Read · 2026-07-09" width="120"><br><strong>Siddhartha</strong><br><small>1922 · Read · 2026-07-09</small></td>
 </tr></table>
 <!-- aggregato:latest-end -->
