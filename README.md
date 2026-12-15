@@ -64,9 +64,9 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 
 <table><tr>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/fa15adc760cecb78cf652f3936ed0b8dcc22a2c088d1d56c0fd24791d0ea9c12" alt="" title="Slow Down: The Degrowth Manifesto · 2020 · Read · 2026-09-29" width="120"><br><strong>Slow Down: The Degrowth Manifesto</strong><br><small>2020 · Read · 2026-09-29</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/afc5601ec84f70565df9559bbebb2401d0fe168cdd7992ab9cfde30b20d27c0a" alt="" title="Slow Down: The Degrowth Manifesto · 2020 · Read · 2026-09-29" width="120"><br><strong>Slow Down: The Degrowth Manifesto</strong><br><small>2020 · Read · 2026-09-29</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/b0b699f9db3f34d839c949b4bd45e75ed00f52a87e8756a6bb1e7a0d11717b2f" alt="" title="The Stranger · 1942 · Read · 2026-08-04" width="120"><br><strong>The Stranger</strong><br><small>1942 · Read · 2026-08-04</small></td>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/9b6579e8d051d7da40c7a521f69d3100410b9192bc5555c07b8d7fcbf7e3e504" alt="" title="El extranjero · 1942 · Read · 2026-08-04" width="120"><br><strong>El extranjero</strong><br><small>1942 · Read · 2026-08-04</small></td>
 <td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/042698d0b5e94d7de68c490a636145797cf9fc4f36ba5c78b601fadfe6f464fa" alt="" title="Siddhartha · 1922 · Read · 2026-07-09" width="120"><br><strong>Siddhartha</strong><br><small>1922 · Read · 2026-07-09</small></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/a8fc2d73aa9e882cc1abee14081c4bf635eabd532c58ad4f71ab49afd216bb98" alt="" title="Cat&#x27;s Cradle · 1963 · Read · 2026-06-17" width="120"><br><strong>Cat&#x27;s Cradle</strong><br><small>1963 · Read · 2026-06-17</small></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/090fedaf8fc2e692e1e7084821255c4dc68e2505851aa7e29ab8f22905722d17" alt="" title="The Bell Jar · 1963 · Read · 2026-06-16" width="120"><br><strong>The Bell Jar</strong><br><small>1963 · Read · 2026-06-16</small></td>
 </tr></table>
 <!-- aggregato:latest-end -->
