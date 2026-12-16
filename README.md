@@ -24,7 +24,7 @@ everything below is powered by [aggregato](https://minipps.github.io/aggregato/)
 ## last listen
 <!-- aggregato:listen-start -->
 <table><tr>
-<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/54b43c72cb703bdcee4835b3b44ffe21a80810c53e38ae23d46c0325cae3703d" alt="" title="Trooper Salute - 成れの果て" width="120"><br><strong>Trooper Salute - 成れの果て</strong></td>
+<td align="center"><img src="https://aggregato.dospuntostr.es/api/v1/media/image/e6a895372230bbaf9b6805e9c88ce2deaa829e872891ea81d8d2c3add4d5a341" alt="" title="phritz, tai hirose - thaw" width="120"><br><strong>phritz, tai hirose - thaw</strong></td>
 </tr></table>
 <!-- aggregato:listen-end -->
 
